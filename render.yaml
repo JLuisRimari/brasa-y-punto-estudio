@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: brasa-y-punto
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""

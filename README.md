@@ -1,0 +1,41 @@
+# Brasa & Punto
+
+Página estática para una tarea de Entorno de Desarrollo Web. Está hecha con HTML, CSS y JavaScript, con tres imágenes originales generadas para este proyecto. La portada y sus textos son propios; el diseño toma como referencia general una web de parrilla y no representa al restaurante usado como inspiración.
+
+## Contenido
+
+- Portada con imagen principal y llamadas a la acción.
+- Secciones breves de presentación, carta, experiencia y contacto.
+- Diseño adaptable a celulares y menú móvil.
+- Sin dependencias ni proceso de compilación.
+
+## Publicación en Render
+
+1. Crea un repositorio público en GitHub y sube todos los archivos de esta carpeta.
+2. En Render, selecciona **New + → Static Site** y conecta ese repositorio.
+3. Deja vacíos el comando de compilación y la carpeta de publicación como `.` (raíz del repositorio).
+4. Pulsa **Deploy Static Site**. Render generará una dirección pública `onrender.com`.
+
+También se incluye `render.yaml` para describir el servicio estático.
+
+## Publicación en GitHub desde la terminal
+
+```bash
+git init
+git add .
+git commit -m "Primera versión del sitio Brasa y Punto"
+git branch -M main
+git remote add origin https://github.com/TU-USUARIO/brasa-y-punto.git
+git push -u origin main
+```
+
+Luego conecta el repositorio a Render.
+
+## Edición
+
+- Cambia textos y secciones en `index.html`.
+- Colores, tamaños y distribución están en `styles.css`.
+- El menú móvil está en `script.js`.
+- Las imágenes están en `assets/`.
+
+Los precios y el correo de contacto son datos de muestra para el proyecto; cámbialos si tu profesor solicita información distinta.
