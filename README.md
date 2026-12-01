@@ -18,6 +18,10 @@ Página estática para una tarea de Entorno de Desarrollo Web. Está hecha con H
 
 También se incluye `render.yaml` para describir el servicio estático.
 
+## Enlace público con GitHub Pages
+
+El sitio también puede publicarse directamente desde este repositorio en GitHub Pages, sin un servidor ni proceso de compilación. Una vez activado, el enlace tiene el formato `https://JLuisRimari.github.io/brasa-y-punto-estudio/`.
+
 ## Publicación en GitHub desde la terminal
 
 ```bash
