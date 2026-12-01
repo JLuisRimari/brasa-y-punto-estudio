@@ -164,3 +164,98 @@ h1 em, h2 em { color: #c99b67; font-weight: 500; }
   .back-top { align-self: center; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+/* Refinamiento visual */
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.site-header { height: 78px; background: rgb(18 17 15 / 42%); backdrop-filter: blur(8px); }
+.brand-mark { border-color: rgb(193 139 78 / 78%); }
+.main-nav { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
+.main-nav .nav-cta { padding: 12px 16px; text-transform: none; letter-spacing: .3px; }
+.hero { min-height: 760px; min-height: max(650px, 92svh); }
+.hero h1 { max-width: 720px; font-size: clamp(54px, 6.1vw, 82px); line-height: .99; text-transform: uppercase; }
+.hero h1 em { display: inline-block; font-style: normal; }
+.hero-shade { background: linear-gradient(90deg, rgb(17 16 14 / 90%) 0%, rgb(17 16 14 / 68%) 38%, rgb(17 16 14 / 21%) 72%, rgb(17 16 14 / 8%) 100%), linear-gradient(0deg, rgb(17 16 14 / 38%), transparent 28%); }
+.intro { background: #211f1d; color: var(--white); padding-top: 90px; padding-bottom: 54px; }
+.intro-kicker, .contact-kicker { color: #b8b0a5; }
+.intro-body { margin-top: 27px; grid-template-columns: 1fr .9fr; gap: 8%; align-items: start; }
+.intro h2 { font-size: clamp(45px, 5vw, 67px); text-transform: uppercase; line-height: .99; }
+.intro h2 em { color: #c18b4e; font-style: normal; }
+.intro-description { padding-top: 7px; }
+.intro-description p { color: #c9c2b8; font-size: 12px; }
+.underlined-link { color: #f3eee5; border-color: #746d63; }
+.intro-gallery { display: grid; grid-template-columns: 1.08fr .92fr; gap: 16px; margin-top: 38px; }
+.intro-photo { position: relative; height: clamp(220px, 25vw, 350px); margin: 0; overflow: hidden; background: #332e28; }
+.intro-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.intro-photo:hover img { transform: scale(1.025); }
+.intro-photo-large img { object-position: 55% center; }
+.intro-photo figcaption { position: absolute; inset: auto 0 0; padding: 34px 18px 14px; color: white; font-size: 8px; letter-spacing: 1.6px; background: linear-gradient(transparent, rgb(0 0 0 / 62%)); }
+.values-row { border-top: 1px solid #49443d; margin-top: 25px; color: #c3bbaf; }
+.menu-section { padding: 88px 0 85px; background: #86131e; color: #fffaf2; }
+.dark-eyebrow { color: #edc3ad; }
+.section-heading { margin-bottom: 35px; }
+.section-heading h2 { text-transform: uppercase; line-height: .98; }
+.section-heading h2 em { color: #efba83; font-style: normal; }
+.heading-side { color: #f0d9d2; }
+.dish-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.dish-card { border: 1px solid rgb(255 255 255 / 27%); padding: 9px; transition: background .25s, transform .25s; }
+.dish-card:hover { background: rgb(255 255 255 / 5%); transform: translateY(-3px); }
+.dish-photo { height: clamp(160px, 17vw, 240px); }
+.dish-card:not(.dish-featured) .dish-photo { margin-top: 0; }
+.dish-meta { min-height: 96px; padding: 15px 4px 8px; }
+.dish-meta h3 { color: #fffaf2; font-size: 19px; }
+.dish-meta p { color: #f0d9d2; }
+.dish-price { color: #f0bd85; }
+.price-note { color: #edc3ad; margin-top: 19px; }
+.experience { min-height: 430px; }
+.experience-image { min-height: 430px; }
+.experience-copy { padding-left: 12%; }
+.experience h2 { line-height: 1.02; }
+.feature-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding: 45px 12.5%; background: #f3f0e9; }
+.feature-strip article { padding: 4px 28px 0 0; border-top: 1px solid #c9c2b7; }
+.feature-strip article + article { border-left: 1px solid #d9d2c8; padding-left: 28px; }
+.feature-strip article > span { display: inline-block; margin: 13px 0 12px; color: #a76a33; font-size: 8px; letter-spacing: 1px; }
+.feature-strip h3 { margin-bottom: 8px; font: 600 20px var(--serif); }
+.feature-strip p { margin-bottom: 4px; color: #706b62; font-size: 10px; line-height: 1.7; }
+.contact-section { display: grid; grid-template-columns: .9fr 1.1fr; min-height: 440px; padding: 0; background: #211f1d; color: var(--white); }
+.contact-photo { min-height: 440px; overflow: hidden; }
+.contact-photo img { width: 100%; height: 100%; min-height: 440px; object-fit: cover; }
+.contact-copy-wrap { align-self: center; padding: 60px 12%; }
+.contact-content { display: block; margin-top: 22px; }
+.contact-content h2 { font-size: clamp(41px, 4.2vw, 59px); text-transform: uppercase; line-height: 1; }
+.contact-content h2 em { color: #c18b4e; font-style: normal; }
+.contact-content .button { margin-top: 23px; }
+.contact-note { margin-top: 34px; color: #b9b1a7; }
+.site-footer { min-height: 104px; }
+
+@media (max-width: 760px) {
+  .site-header { height: 72px; }
+  .hero { min-height: max(650px, 93svh); }
+  .hero h1 { max-width: 490px; font-size: clamp(43px, 10.5vw, 66px); line-height: 1.01; }
+  .hero-shade { background: linear-gradient(90deg, rgb(17 16 14 / 88%), rgb(17 16 14 / 48%) 85%), linear-gradient(0deg, rgb(17 16 14 / 37%), transparent 40%); }
+  .intro { padding-top: 70px; padding-bottom: 44px; }
+  .intro h2 { font-size: clamp(41px, 10vw, 56px); }
+  .intro-body { grid-template-columns: 1fr; gap: 20px; }
+  .intro-gallery { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 28px; }
+  .intro-photo { height: 35vw; min-height: 150px; }
+  .intro-photo figcaption { padding: 25px 10px 10px; font-size: 7px; letter-spacing: .8px; }
+  .values-row { gap: 9px; font-size: 7px; letter-spacing: .7px; }
+  .menu-section { padding: 68px 0 63px; }
+  .dish-grid { grid-template-columns: 1fr; gap: 14px; }
+  .dish-card { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 13px; }
+  .dish-photo { height: 130px; }
+  .dish-meta { min-height: 0; display: block; padding: 8px 4px; }
+  .dish-meta h3 { font-size: 18px; }
+  .dish-price { display: block; margin-top: 11px; }
+  .experience { grid-template-columns: 1fr; }
+  .experience-image { min-height: 280px; height: 58vw; }
+  .experience-copy { padding: 50px 7% 55px; }
+  .feature-strip { grid-template-columns: 1fr; gap: 18px; padding: 34px 7%; }
+  .feature-strip article { padding-right: 0; }
+  .feature-strip article + article { border-left: 0; padding-left: 0; }
+  .feature-strip article > span { margin: 10px 0 8px; }
+  .contact-section { grid-template-columns: 1fr; }
+  .contact-photo { height: 55vw; min-height: 230px; }
+  .contact-photo img { min-height: 230px; }
+  .contact-copy-wrap { padding: 44px 7% 48px; }
+  .contact-content h2 { font-size: clamp(40px, 9.8vw, 56px); }
+}

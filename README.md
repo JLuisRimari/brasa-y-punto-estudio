@@ -1,13 +1,17 @@
 # Brasa & Punto
 
-Página estática para una tarea de Entorno de Desarrollo Web. Está hecha con HTML, CSS y JavaScript, con tres imágenes originales generadas para este proyecto. La portada y sus textos son propios; el diseño toma como referencia general una web de parrilla y no representa al restaurante usado como inspiración.
+Página estática para una tarea de Entorno de Desarrollo Web. Está hecha con HTML, CSS y JavaScript, con cinco imágenes originales generadas para este proyecto. La portada y sus textos son propios; el diseño toma como referencia general una web de parrilla y no representa al restaurante usado como inspiración.
 
 ## Contenido
 
 - Portada con imagen principal y llamadas a la acción.
-- Secciones breves de presentación, carta, experiencia y contacto.
+- Secciones de presentación, carta, experiencia, atributos y contacto.
 - Diseño adaptable a celulares y menú móvil.
 - Sin dependencias ni proceso de compilación.
+
+## Sitio publicado
+
+La versión pública se encuentra en [Brasa & Punto](https://jluisrimari.github.io/brasa-y-punto-estudio/).
 
 ## Publicación en Render
 
